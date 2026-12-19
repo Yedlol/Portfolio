@@ -124,9 +124,9 @@ export const timeline: TimelineEntry[] = [
     org: 'TSK Invent Sdn. Bhd., Johor Bahru, Johor',
     date: '3 Aug 2026 – 15 Jan 2027 · 24-week industrial training',
     points: [
-      'Built a Laravel tool that maps about 280 ERP models and their relationships for the company\'s AI assistant (IRIS).',
-      'Created and refined IRIS intents and training questions, improving them from user feedback.',
-      'Traced ERP data to database tables and developed and improved the TSK Invent company website.',
+      "Built and improved features for the company's AI assistant (IRIS), which answers staff questions using ERP data, including production run rate reports, follow-up question handling and Excel exports.",
+      'Mapped ERP modules to their database tables, models and relationships, and traced production data (BoM, work orders, manufacturing flow) back to its source.',
+      "Handled IT support: software installs, email setup, network cabling, access door hardware, and updating the company's Information Security Procedure.",
     ],
     tags: ['Laravel', 'PHP', 'MySQL', 'HeidiSQL', 'Cursor AI', 'Laravel Herd'],
   },
