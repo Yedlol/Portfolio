@@ -201,6 +201,15 @@ export function Experience() {
                       </li>
                     ))}
                   </ul>
+                  {e.tags && (
+                    <ul className="mt-5 flex flex-wrap gap-2" aria-label="Tools">
+                      {e.tags.map((t) => (
+                        <li key={t}>
+                          <Chip>{t}</Chip>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </Reveal>
             </li>

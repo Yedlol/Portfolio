@@ -113,21 +113,22 @@ export type TimelineEntry = {
   org: string
   date: string
   points: string[]
+  tags?: string[]
   placeholder?: boolean
 }
 
 export const timeline: TimelineEntry[] = [
   {
-    // From Iqmal's preliminary industrial training report (TSK Invent). Confirm end date.
     kind: 'Experience',
-    title: 'Industrial Trainee: Software Development & AI',
-    org: 'TSK Invent Sdn. Bhd., Iskandar Puteri, Johor',
-    date: 'August 2026 – January 2027',
+    title: 'IT Intern, ERP and AI Systems',
+    org: 'TSK Invent Sdn. Bhd., Johor Bahru, Johor',
+    date: '3 Aug 2026 – 15 Jan 2027 · 24-week industrial training',
     points: [
-      'Built an ERP Relationship Documentation & Visualization System in Laravel that maps about 280 Eloquent models and their relationships, used as a reference tool for IRIS, the company\'s AI assistant for ERP data.',
-      'Created and refined intents and training questions for IRIS so it understands what users are asking, improving them through user feedback.',
-      'Traced ERP data to database tables, studied the Work Order and Inventory modules with SQL, and developed and improved the TSK Invent company website.',
+      'Built a Laravel tool that maps about 280 ERP models and their relationships for the company\'s AI assistant (IRIS).',
+      'Created and refined IRIS intents and training questions, improving them from user feedback.',
+      'Traced ERP data to database tables and developed and improved the TSK Invent company website.',
     ],
+    tags: ['Laravel', 'PHP', 'MySQL', 'HeidiSQL', 'Cursor AI', 'Laravel Herd'],
   },
   {
     kind: 'Education',
@@ -143,7 +144,7 @@ export const timeline: TimelineEntry[] = [
 
 // span = columns out of 6 on large screens (each row adds up to 6)
 export const skills = [
-  { title: 'Programming', items: ['C#', 'C', 'Java', 'PHP', 'HTML', 'CSS'], icon: 'code', span: 4 },
+  { title: 'Programming', items: ['C#', 'C', 'Java', 'PHP', 'Laravel', 'HTML', 'CSS'], icon: 'code', span: 4 },
   { title: 'Mobile Development', items: ['Flutter', 'Visual Studio Code', 'Unity'], icon: 'phone', span: 2 },
   { title: 'Game Development', items: ['Unity', 'C#', 'XR Interaction Toolkit'], icon: 'gamepad', span: 2 },
   { title: 'Design & Multimedia', items: ['Figma', 'Blender', 'Canva', 'CapCut'], icon: 'palette', span: 4 },
