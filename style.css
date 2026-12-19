@@ -200,6 +200,37 @@ body {
   border: 1px solid #334155;
 }
 
+.project-card img.img-contain {
+  object-fit: contain;
+  background-color: #0f172a;
+  padding: 16px;
+}
+
+.project-banner {
+  height: 190px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.project-banner span {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f8fafc;
+  letter-spacing: 1px;
+}
+
+.banner-restaurant {
+  background: linear-gradient(135deg, #ea580c, #facc15);
+}
+
+.banner-pdf {
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
+}
+
 /* EDUCATION */
 .education-section {
   background-color: #111827;
