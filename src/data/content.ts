@@ -120,7 +120,7 @@ export type TimelineEntry = {
 export const timeline: TimelineEntry[] = [
   {
     kind: 'Experience',
-    title: 'IT Intern, ERP and AI Systems',
+    title: 'IT Intern, ERP & AI Systems',
     org: 'TSK Invent Sdn. Bhd., Johor Bahru, Johor',
     date: '3 Aug 2026 – 15 Jan 2027 · 24-week industrial training',
     points: [
