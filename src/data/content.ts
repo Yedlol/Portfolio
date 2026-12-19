@@ -118,13 +118,16 @@ export type TimelineEntry = {
 
 export const timeline: TimelineEntry[] = [
   {
-    // PLACEHOLDER: replace with Iqmal's internship details (company, role, dates, highlights).
+    // From Iqmal's preliminary industrial training report (TSK Invent). Confirm end date.
     kind: 'Experience',
-    title: 'Internship: role to be added',
-    org: 'Company name to be added',
-    date: 'Dates to be added',
-    points: ['Highlights of the internship will go here.'],
-    placeholder: true,
+    title: 'Industrial Trainee: Software Development & AI',
+    org: 'TSK Invent Sdn. Bhd., Iskandar Puteri, Johor',
+    date: 'August 2026 – January 2027',
+    points: [
+      'Built an ERP Relationship Documentation & Visualization System in Laravel that maps about 280 Eloquent models and their relationships, used as a reference tool for IRIS, the company\'s AI assistant for ERP data.',
+      'Created and refined intents and training questions for IRIS so it understands what users are asking, improving them through user feedback.',
+      'Traced ERP data to database tables, studied the Work Order and Inventory modules with SQL, and developed and improved the TSK Invent company website.',
+    ],
   },
   {
     kind: 'Education',
